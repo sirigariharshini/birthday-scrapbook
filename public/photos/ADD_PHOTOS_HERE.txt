@@ -1,0 +1,1 @@
+Add cover.jpg and memory-01.jpg through memory-10.jpg to this folder. See README.md.
